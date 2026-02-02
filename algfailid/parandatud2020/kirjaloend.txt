@@ -1,0 +1,1223 @@
+ 1	 1. Barbarus Semperile
+ 2	 2. Barbarus Semperile
+ 3	 3. Barbarus Semperile
+ 4	 4. Barbarus Semperile
+ 5	 5. Semper Barbarusele
+ 6	 6. Barbarus Semperile
+ 7	 7. Barbarus Semperile
+ 8	 8. Barbarus Semperile
+ 9	 9. Barbarus Semperile
+ 10	 10. Barbarus Semperile
+ 11	 11. Semper Barbarusele
+ 12	 12. Barbarus Semperile
+ 13	 13. Semper Barbarusele
+ 14	 14. Barbarus Semperile
+ 15	 15. Barbarus Semperile
+ 16	 16. Barbarus Semperile
+ 17	 17. Semper Barbarusele
+ 18	 18. Barbarus Semperile
+ 19	 19. Semper jt. Barbarusele
+ 20	 20. Barbarus Semperile
+ 21	 21. Semper Barbarusele
+ 22	 22. Barbarus Semperile
+ 23	 23. Semper Barbarusele
+ 24	 24. Barbarus Semperile
+ 25	 25. Barbarus Semperile
+ 26	 26. Semper Barbarusele
+ 27	 27. Barbarus Semperile
+ 28	 28. Barbarus Semperile
+ 29	 29. Semper Barbarusele
+ 30	 30. Barbarus Semperile
+ 31	 31. Barbarus Semperile
+ 32	 32. Semper Barbarusele
+ 33	 33. Barbarus Semperile
+ 34	 34. Semper Barbarusele
+ 35	 35. Barbarus Semperile
+ 36	 36. Barbarus Semperile
+ 37	 37. Semper Barbarusele
+ 38	 38. Semper Barbarusele
+ 39	 39. Barbarus Semperile
+ 40	 40. Barbarus Semperile
+ 41	 41. Semper Barbarusele
+ 42	 42. Semper Barbarusele
+ 43	 43. Barbarus Semperile
+ 44	 44. Semper Barbarusele
+ 45	 45. Barbarus Semperile
+ 46	 46. Semper Barbarusele
+ 47	 47. Barbarus Semperile
+ 48	 48. Semper Barbarusele
+ 49	 49. Barbarus Semperile
+ 50	 50. Semper Barbarusele
+ 51	 51. Semper Barbarusele
+ 52	 52. Barbarus Semperile
+ 53	 53. Barbarus Semperile ja Tuglasele
+ 54	 54. Semper Barbarusele
+ 55	 55. Barbarus Semperile
+ 56	 56. Semper Barbarusele
+ 57	 57. Semper Barbarusele
+ 58	 58. Barbarus Semperile
+ 59	 59. Semper Barbarusele
+ 60	 60. Barbarus Semperile
+ 61	 61. Barbarus Semperile
+ 62	 62. Semper Barbarusele
+ 63	 63. Barbarus Semperile
+ 64	 64. Semper Barbarusele
+ 65	 65. Barbarus Semperile
+ 66	 66. Barbarus Semperile
+ 67	 67. Semper Barbarusele
+ 68	 68. Barbarus Semperile
+ 69	 69. Barbarus Semperile
+ 70	 70. Semper Barbarusele
+ 71	 71. Barbarus Semperile
+ 72	 72. Barbarus jt Semperile
+ 73	 73. Barbarus Semperile
+ 74	 74. Barbarus Semperile
+ 75	 75. Semper ja Tuglas Barbarusele
+ 76	 76. Semper Barbarusele
+ 77	 77. Semper Barbarusele
+ 78	 78. Barbarus Semperile
+ 79	 79. Barbarus Semperile
+ 80	 80. Semper Barbarusele
+ 81	 81. Barbarus Semperile
+ 82	 82. Semper Barbarusele
+ 83	 83. Semper Barbarusele
+ 84	 84. Barbarus Semperile
+ 85	 85. Barbarus Semperile
+ 86	 86. Semper Barbarusele
+ 87	 87. Semper Barbarusele
+ 88	 88. Semper Barbarusele
+ 89	 89. Barbarus Semperile
+ 90	 90. Semper Barbarusele
+ 91	 91. Barbarus Semperile
+ 92	 92. Semper Barbarusele
+ 93	 93. Barbarus Semperile
+ 94	 94. Semper Barbarusele
+ 95	 95. Barbarus Semperile
+ 96	 96. Semper Barbarusele
+ 97	 97. Barbarus Semperile
+ 98	 98. Semper Barbarusele
+ 99	 99. Semper Barbarusele
+ 100	 100. Barbarus Semperile
+ 101	 101. Semper Barbarusele
+ 102	 102. Barbarus Semperile
+ 103	 103. Barbarus Semperile
+ 104	 104. Semper Barbarusele
+ 105	 105. Barbarus Semperile
+ 106	 106. Barbarus Semperile
+ 107	 107. Semper Barbarusele
+ 108	 108. Semper Barbarusele
+ 109	 109. Barbarus jt. Semperile
+ 110	 110. Barbarus Semperile
+ 111	 111. Barbarus Semperile
+ 112	 112. Semper Barbarusele
+ 113	 113. Barbarus Semperile
+ 114	 114. Barbarus Semperile
+ 115	 115. Semper Barbarusele
+ 116	 116. Barbarus Semperile
+ 117	 117. Barbarus Semperile
+ 118	 118. Semper Barbarusele
+ 119	 119. Barbarus Semperile
+ 120	 120. Semper Barbarusele
+ 121	 121. Barbarus Semperile
+ 122	 122. Barbarus Semperile
+ 123	 123. Semper Barbarusele
+ 124	 124. Barbarus Semperile
+ 125	 125. Barbarus Semperile
+ 126	 126. Barbarus Semperile
+ 127	 127. Barbarus Semperile
+ 128	 128. Semper Barbarusele
+ 129	 129. Barbarus Semperile
+ 130	 130. Semper Barbarusele
+ 131	 131. Barbarus Semperile
+ 132	 132. Semper Barbarusele
+ 133	 133. Barbarus Semperile
+ 134	 134. Barbarus Semperile
+ 135	 135. Semper Barbarusele
+ 136	 136. Barbarus Semperile
+ 137	 137. Semper Barbarusele
+ 138	 138. Semper jt. Barbarusele
+ 139	 139. Semper Barbarusele
+ 140	 140. Barbarus Semperile
+ 141	 141. Barbarus ja J. Vahtra Semperile
+ 142	 142. Semper Barbarusele
+ 143	 143. Barbarus Semperile
+ 144	 144. Semper Barbarusele
+ 145	 145. Barbarus Semperile
+ 146	 146. Barbarus Semperile
+ 147	 147. Semper Barbarusele
+ 148	 148. Barbarus Semperile
+ 149	 149. Semper Barbarusele
+ 150	 150. Barbarus Semperile
+ 151	 151. Semper Barbarusele
+ 152	 152. Barbarus Semperile
+ 153	 153. Semper Barbarusele
+ 154	 154. Barbarus jt Semperile
+ 155	 155. Barbarus Semperile
+ 156	 156. Barbarus Semperile
+ 157	 157. Semper Barbarusele
+ 158	 158. Barbarus Semperile
+ 159	 159. Semper Barbarusele
+ 160	 160. Semper Barbarusele
+ 161	 161. Barbarus Semperile
+ 162	 162. Semper Barbarusele
+ 163	 163. Barbarus Semperile
+ 164	 164. Semper Barbarusele
+ 165	 165. Barbarus Semperile
+ 166	 166. Barbarus Semperile
+ 167	 167. Semper Barbarusele
+ 168	 168. Semper jt Barbarusele
+ 169	 169. Barbarus Semperile
+ 170	 170. Semper Barbarusele
+ 171	 171. Semper Barbarusele
+ 172	 172. Barbarus Semperile
+ 173	 173. Semper Barbarusele
+ 174	 174. Barbarus Semperile
+ 175	 175. Barbarus Semperile
+ 176	 176. Semper Barbarusele
+ 177	 177. Barbarus Semperile
+ 178	 178. Barbarus Semperile
+ 179	 179. Semper Barbarusele
+ 180	 180. Barbarus Semperile
+ 181	 181. Semper Barbarusele
+ 182	 182. Barbarus Semperile
+ 183	 183. Semper Barbarusele
+ 184	 184. Barbarus Semperile
+ 185	 185. Semper Barbarusele
+ 186	 186. Barbarus Semperile
+ 187	 187. Semper Barbarusele
+ 188	 188. Barbarus Semperile
+ 189	 189. Semper Barbarusele
+ 190	 190. Semper Barbarusele
+ 191	 191. Semper Barbarusele
+ 192	 192. Barbarus Semperile
+ 193	 193. Semper Barbarusele
+ 194	 194. Barbarus Semperile
+ 195	 195. Semper Barbarusele
+ 196	 196. Barbarus Semperile
+ 197	 197. Semper Barbarusele
+ 198	 198. Barbarus Semperile
+ 199	 199. Semper Barbarusele
+ 200	 200. Barbarus Semperile
+ 201	 201. Barbarus Semperile
+ 202	 202. Semper Barbarusele
+ 203	 203. Barbarus Semperile
+ 204	 204. Semper Barbarusele
+ 205	 205. Barbarus Semperile
+ 206	 206. Semper Barbarusele
+ 207	 207. Barbarus Semperile
+ 208	 208. Semper Barbarusele
+ 209	 209. Barbarus Semperile
+ 210	 210. Barbarus Semperile
+ 211	 211. Semper Barbarusele
+ 212	 212. Barbarus Semperile
+ 213	 213. Semper Barbarusele
+ 214	 214. Semper Barbarusele
+ 215	 215. Barbarus Semperile
+ 216	 216. Barbarus Semperile
+ 217	 217. Semper Barbarusele
+ 218	 218. Barbarus Semperile
+ 219	 219. Semper Barbarusele
+ 220	 220. Barbarus Semperile
+ 221	 221. Semper Barbarusele
+ 222	 222. Semper Barbarusele
+ 223	 223. Barbarus Semperile
+ 224	 224. Barbarus Semperile
+ 225	 225. Barbarus Semperile
+ 226	 226. Semper Barbarusele
+ 227	 227. Barbarus Semperile
+ 228	 228. Semper Barbarusele
+ 229	 229. Barbarus Semperile
+ 230	 230. Semper Barbarusele
+ 231	 231. Semper Barbarusele
+ 232	 232. Barbarus Semperile
+ 233	 233. Semper Barbarusele
+ 234	 234. Barbarus Semperile
+ 235	 235. Semper Barbarusele
+ 236	 236. Barbarus Semperile
+ 237	 237. Semper Barbarusele
+ 238	 237. Semper Barbarusele
+ 239	 238. Barbarus Semperile
+ 240	 239. Semper Barbarusele
+ 241	 240. Barbarus Semperile
+ 242	 241. Semper Barbarusele
+ 243	 242. Barbarus Semperile
+ 244	 243. Semper Barbarusele
+ 245	 244. Barbarus Semperile
+ 246	 245. Semper Barbarusele
+ 247	 246. Barbarus Semperile
+ 248	 247. Barbarus Semperile
+ 249	 248. Barbarus Semperile 
+ 250	 249. Barbarus Semperile
+ 251	 250. Barbarus Semperile
+ 252	 251. Semper Barbarusele
+ 253	 252. Barbarus Semperile
+ 254	 253. Semper Barbarusele
+ 255	 254. Semper Barbarusele
+ 256	 255. Barbarus Semperile
+ 257	 257. Semper Barbarusele
+ 258	 258. Barbarus Semperile
+ 259	 259. Semper Barbarusele
+ 260	 260. Semper Barbarusele
+ 261	 261. Barbarus Semperile
+ 262	 262. Barbarus Semperile
+ 263	 263. Semper Barbarusele
+ 264	 264. Barbarus Semperile
+ 265	 265. Semper Barbarusele
+ 266	 266. Barbarus Semperile
+ 267	 267. Semper Barbarusele
+ 268	 268. Barbarus Semperile
+ 269	 269. Semper Barbarusele
+ 270	 270. Barbarus Semperile
+ 271	 271. Barbarus Semperile
+ 272	 272. Semper Barbarusele
+ 273	 273. Barbarus Semperile
+ 274	 274. Barbarus Semperile
+ 275	 275. Semper Barbarusele
+ 276	 276. Barbarus Semperile
+ 277	 277. Semper Barbarusele
+ 278	 278. Semper Barbarusele
+ 279	 279. Barbarus Semperile
+ 280	 280. Barbarus Semperile
+ 281	 281. Semper Barbarusele
+ 282	 282. Barbarus Semperile
+ 283	 283. Semper Barbarusele
+ 284	 284. Barbarus Semperile
+ 285	 285. Semper Barbarusele
+ 286	 286. Semper Barbarusele
+ 287	 287. Barbarus Semperile
+ 288	 288. Semper Barbarusele
+ 289	 289. Semper Barbarusele
+ 290	 290. Semper Barbarusele
+ 291	 291. Barbarus Semperile
+ 292	 292. Semper Barbarusele
+ 293	 293. Semper Barbarusele
+ 294	 294. Barbarus Semperile
+ 295	 295. Semper Barbarusele
+ 296	 296. Barbarus Semperile
+ 297	 297. Semper Barbarusele
+ 298	 298. Barbarus Semperile
+ 299	 299. Semper Barbarusele
+ 300	 300. Barbarus Semperile
+ 301	 301. Barbarus Semperile
+ 302	 302. Semper Barbarusele
+ 303	 303. Barbarus Semperile
+ 304	 304. Semper Barbarusele
+ 305	 305. Semper Barbarusele
+ 306	 306. Barbarus Semperile
+ 307	 307. Barbarus Semperile
+ 308	 308. Semper Barbarusele
+ 309	 309. Barbarus Semperile
+ 310	 310. Semper Barbarusele
+ 311	 311. Barbarus Semperile
+ 312	 312. Barbarus Semperile
+ 313	 313. Semper Barbarusele
+ 314	 314. Semper Barbarusele
+ 315	 315. Barbarus Semperile
+ 316	 316. Barbarus Semperile
+ 317	 317. Semper Barbarusele
+ 318	 318. Barbarus Semperile
+ 319	 319. Barbarus Semperile
+ 320	 320. Semper Barbarusele
+ 321	 321. Barbarus Semperile
+ 322	 322. Barbarus Semperile
+ 323	 323. Semper Barbarusele
+ 324	 324. Barbarus Semperile
+ 325	 325. Semper Barbarusele
+ 326	 326. Barbarus Semperile
+ 327	 327. Barbarus Semperile
+ 328	 328. Semper Barbarusele
+ 329	 329. Semper Barbarusele
+ 330	 330. Barbarus Semperile
+ 331	 331. Barbarus Semperile
+ 332	 332. Semper Barbarusele
+ 333	 333. Barbarus Semperile
+ 334	 334. Semper Barbarusele
+ 335	 335. Barbarus Semperile
+ 336	 336. Semper Barbarusele
+ 337	 337. Barbarus Semperile
+ 338	 338. Barbarus Semperile
+ 339	 339. Semper Barbarusele
+ 340	 340. Barbarus Semperile
+ 341	 338. Semper Barbarusele
+ 342	 339. Barbarus Semperile
+ 343	 340. Semper Barbarusele
+ 344	 341. Barbarus Semperile
+ 345	 342. Barbarus Semperile
+ 346	 343. Barbarus Semperile
+ 347	 344. Semper Barbarusele
+ 348	 345. Barbarus Semperile
+ 349	 346. Semper Barbarusele
+ 350	 347. Barbarus Semperile
+ 351	 348. Semper Barbarusele
+ 352	 349. Barbarus Semperile
+ 353	 350. Semper Barbarusele
+ 354	 351. Barbarus Semperile
+ 355	 352. Semper Barbarusele
+ 356	 353. Barbarus Semperile
+ 357	 354. Semper Barbarusele
+ 358	 355. Barbarus Semperile
+ 359	 356. Semper Barbarusele
+ 360	 357. Barbarus Semperile
+ 361	 358. Barbarus Semperile
+ 362	 359. Barbarus Semperile
+ 363	 361. Barbarus Semperile
+ 364	 362. Barbarus Semperile
+ 365	 363. Semper Barbarusele
+ 366	 364. Barbarus Semperile
+ 367	 365. Barbarus Semperile
+ 368	 366. Barbarus Semperile
+ 369	 367. Barbarus Semperile
+ 370	 368. Barbarus Semperile
+ 371	 369. Semper Barbarusele
+ 372	 370. Barbarus Semperile
+ 373	 371. Barbarus Semperile
+ 374	 372. Semper Barbarusele
+ 375	 373. Barbarus Semperile
+ 376	 374. Semper Barbarusele
+ 377	 375. Barbarus Semperile
+ 378	 376. Semper Barbarusele
+ 379	 377. Barbarus Semperile
+ 380	 378. Semper Barbarusele
+ 381	 379. Barbarus Semperile
+ 382	 380. Semper Barbarusele
+ 383	 381. Barbarus Semperile
+ 384	 382. Semper Barbarusele
+ 385	 383. Barbarus Semperile
+ 386	 384. Barbarus Semperile
+ 387	 385. Semper Barbarusele
+ 388	 386. Barbarus Semperile
+ 389	 387. Semper Barbarusele
+ 390	 388. Barbarus Semperile
+ 391	 389. Semper Barbarusele
+ 392	 390. Barbarus Semperile
+ 393	 391. Barbarus Semperile
+ 394	 392. Semper Barbarusele
+ 395	 393. Barbarus Semperile
+ 396	 394. Barbarus Semperile
+ 397	 395. Semper Barbarusele
+ 398	 396. Barbarus Semperile
+ 399	 397. Semper Barbarusele
+ 400	 398. Barbarus Semperile
+ 401	 399. Barbarus Semperile
+ 402	 400. Barbarus Semperile
+ 403	 401. Semper Barbarusele
+ 404	 402. Barbarus Semperile
+ 405	 403. Semper Barbarusele
+ 406	 404. Barbarus Semperile
+ 407	 405. Barbarus Semperile
+ 408	 406. Semper Barbarusele
+ 409	 407. Barbarus Semperile
+ 410	 408. Barbarus Semperile
+ 411	 409. Semper Barbarusele
+ 412	 410. Barbarus Semperile
+ 413	 411. Semper Barbarusele
+ 414	 412. Barbarus Semperile
+ 415	 413. Semper Barbarusele
+ 416	 414. Barbarus Semperile
+ 417	 415. Semper Barbarusele
+ 418	 416. Barbarus Semperile
+ 419	 417. Semper Barbarusele
+ 420	 418. Barbarus Semperile
+ 421	 419. Barbarus Semperile
+ 422	 420. Semper Barbarusele
+ 423	 421. Barbarus Semperile
+ 424	 422. Semper Barbarusele
+ 425	 423. Barbarus Semperile
+ 426	 424. Barbarus Semperile
+ 427	 425. Barbarus Semperile
+ 428	 426. Semper Barbarusele
+ 429	 427. Semper Barbarusele
+ 430	 428. Barbarus Semperile
+ 431	 429. Semper Barbarusele
+ 432	 430. Barbarus Semperile
+ 433	 431. Barbarus Semperile
+ 434	 432. Barbarus Semperile
+ 435	 433. Semper Barbarusele
+ 436	 434. Barbarus Semperile
+ 437	 435. Semper Barbarusele
+ 438	 436. Barbarus Semperile
+ 439	 437. Semper Barbarusele
+ 440	 438. Barbarus Semperile
+ 441	 439. Barbarus Semperile
+ 442	 440. Semper Barbarusele
+ 443	 441. Barbarus Semperile
+ 444	 442. Semper Barbarusele
+ 445	 443. Barbarus Semperile
+ 446	 444. Semper Barbarusele
+ 447	 445. Barbarus Semperile
+ 448	 446. Semper Barbarusele
+ 449	 447. Barbarus Semperile
+ 450	 448. Semper Barbarusele
+ 451	 449. Semper Barbarusele
+ 452	 450. Barbarus Semperile
+ 453	 451. Barbarus Semperile
+ 454	 452. Semper Barbarusele
+ 455	 453. Barbarus Semperile
+ 456	 454. Barbarus Semperile
+ 457	 455. Semper Barbarusele
+ 458	 456. Barbarus Semperile
+ 459	 457. Barbarus Semperile
+ 460	 458. Semper Barbarusele
+ 461	 459. Barbarus Semperile
+ 462	 460. Semper Barbarusele
+ 463	 461. Barbarus Semperile
+ 464	 462. Barbarus Semperile
+ 465	 463. Semper Barbarusele
+ 466	 464. Semper Barbarusele
+ 467	 465. Barbarus Semperile
+ 468	 466. Barbarus Semperile
+ 469	 467. Semper Barbarusele
+ 470	 468. Barbarus Semperile
+ 471	 469. Semper Barbarusele
+ 472	 470. Barbarus Semperile
+ 473	 471. Barbarus Semperile
+ 474	 472. Barbarus Semperile
+ 475	 473. Semper Barbarusele
+ 476	 474. Barbarus Semperile
+ 477	 475. Semper Barbarusele
+ 478	 476. Barbarus Semperile
+ 479	 477. Semper Barbarusele
+ 480	 478. Barbarus Semperile
+ 481	 479. Semper Barbarusele
+ 482	 480. Barbarus Semperile
+ 483	 481. Semper Barbarusele
+ 484	 482. Barbarus Semperile
+ 485	 483. Barbarus Semperile
+ 486	 484. Semper Barbarusele
+ 487	 485. Barbarus Semperile
+ 488	 486. Semper Barbarusele
+ 489	 487. Barbarus Semperile
+ 490	 488. Barbarus Semperile
+ 491	 489. Semper Barbarusele
+ 492	 490. Barbarus Semperile
+ 493	 491. Semper Barbarusele
+ 494	 492. Barbarus Semperile
+ 495	 493. Barbarus Semperile
+ 496	 494. Barbarus Semperile
+ 497	 495. Semper Barbarusele
+ 498	 496. Barbarus Semperile
+ 499	 497. Semper Barbarusele
+ 500	 498. Barbarus Semperile
+ 501	 499. Barbarus Semperile
+ 502	 500. Barbarus Semperile
+ 503	 501. Semper Barbarusele
+ 504	 502. Semper Barbarusele
+ 505	 503. Barbarus Semperile
+ 506	 504. Barbarus Semperile
+ 507	 505. Barbarus Semperile
+ 508	 506. Barbarus Semperile
+ 509	 507. Semper Barbarusele
+ 510	 508. Barbarus Semperile
+ 511	 509. Barbarus Semperile
+ 512	 510. Semper Barbarusele
+ 513	 511. Barbarus Semperile
+ 514	 512. Semper Barbarusele
+ 515	 513. Barbarus Semperile
+ 516	 514. Barbarus Semperile
+ 517	 515. Semper Barbarusele
+ 518	 516. Barbarus Semperile
+ 519	 517. Barbarus Semperile
+ 520	 518. Semper Barbarusele
+ 521	 519. Barbarus Semperile
+ 522	 520. Barbarus Semperile
+ 523	 521. Barbarus Semperile
+ 524	 522. Semper Barbarusele
+ 525	 523. Semper Barbarusele
+ 526	 524. Barbarus Semperile
+ 527	 525. Barbarus Semperile
+ 528	 526. Semper Barbarusele
+ 529	 527. Barbarus Semperile
+ 530	 528. Barbarus Semperile
+ 531	 529. Barbarus Semperile
+ 532	 530. Semper Barbarusele
+ 533	 531. Barbarus Semperile
+ 534	 532. Semper Barbarusele
+ 535	 533. Barbarus Semperile
+ 536	 534. Barbarus Semperile
+ 537	 535. Semper Barbarusele
+ 538	 536. Barbarus Semperile
+ 539	 537. Barbarus Semperile
+ 540	 538. Semper Barbarusele
+ 541	 539. Barbarus Semperile
+ 542	 540. Semper Barbarusele
+ 543	 541. Barbarus Semperile
+ 544	 542. Semper Barbarusele
+ 545	 543. Barbarus Semperile
+ 546	 544. Semper Barbarusele
+ 547	 545. Barbarus Semperile
+ 548	 546. Barbarus Semperile
+ 549	 547. Semper Barbarusele
+ 550	 548. Barbarus Semperile
+ 551	 549. Semper Barbarusele
+ 552	 550. Barbarus Semperile
+ 553	 551. Semper Barbarusele
+ 554	 552. Barbarus Semperile
+ 555	 553. Barbarus Semperile
+ 556	 554. Semper Barbarusele
+ 557	 555. Barbarus Semperile
+ 558	 556. Barbarus Semperile
+ 559	 557. Barbarus Semperile
+ 560	 558. Barbarus Semperile
+ 561	 559. Barbarus Semperile
+ 562	 560. Semper Barbarusele
+ 563	 561. Semper Barbarusele
+ 564	 562. Barbarus Semperile
+ 565	 563. Barbarus Semperile
+ 566	 564. Barbarus Semperile
+ 567	 565. Barbarus Semperile
+ 568	 566. Barbarus Semperile
+ 569	 567. Barbarus Semperile
+ 570	 568. Barbarus Semperile
+ 571	 569. Semper Barbarusele
+ 572	 570. Barbarus Semperile
+ 573	 571. Semper Barbarusele
+ 574	 572. Barbarus Semperile
+ 575	 573. Semper Barbarusele
+ 576	 574. Barbarus Semperile
+ 577	 575. Semper Barbarusele
+ 578	 576. Barbarus Semperile
+ 579	 577. Semper Barbarusele
+ 580	 578. Barbarus Semperile
+ 581	 579. Semper Barbarusele
+ 582	 580. Barbarus Semperile
+ 583	 581. Barbarus Semperile
+ 584	 582. Semper Barbarusele
+ 585	 583. Barbarus Semperile
+ 586	 584. Barbarus Semperile
+ 587	 585. Barbarus Semperile
+ 588	 586. Semper Barbarusele
+ 589	 587. Semper Barbarusele
+ 590	 588. Barbarus Semperile
+ 591	 589. Barbarus Semperile
+ 592	 590. Semper Barbarusele
+ 593	 591. Barbarus Semperile
+ 594	 592. Semper Barbarusele
+ 595	 593. Barbarus Semperile
+ 596	 594. Semper Barbarusele
+ 597	 595. Barbarus Semperile
+ 598	 596. Semper Barbarusele
+ 599	 597. Barbarus Semperile
+ 600	 598. Barbarus Semperile
+ 601	 599. Semper Barbarusele
+ 602	 600. Barbarus Semperile
+ 603	 601. Semper Barbarusele
+ 604	 602. Barbarus Semperile
+ 605	 603. Barbarus Semperile
+ 606	 604. Barbarus Semperile
+ 607	 605. Barbarus Semperile
+ 608	 606. Semper Barbarusele
+ 609	 607. Barbarus Semperile
+ 610	 608. Semper Barbarusele
+ 611	 609. Barbarus Semperile
+ 612	 610. Semper Barbarusele
+ 613	 611. Semper Barbarusele
+ 614	 612. Barbarus Semperile
+ 615	 613. Semper Barbarusele
+ 616	 614. Barbarus Semperile
+ 617	 615. Barbarus Semperile
+ 618	 616. Semper Barbarusele
+ 619	 617. Barbarus Semperile
+ 620	 618. Semper Barbarusele
+ 621	 619. Barbarus Semperile
+ 622	 620. Semper Barbarusele
+ 623	 621. Barbarus Semperile
+ 624	 622. Semper Barbarusele
+ 625	 623. Barbarus Semperile
+ 626	 624. Barbarus Semperile
+ 627	 625. Barbarus Semperile
+ 628	 627. Barbarus Semperile
+ 629	 626. Barbarus Semperile
+ 630	 628. Semper Barbarusele
+ 631	 629. Barbarus Semperile
+ 632	 630. Barbarus Semperile
+ 633	 631. Semper Barbarusele
+ 634	 632. Barbarus Semperile
+ 635	 633. Semper Barbarusele
+ 636	 634. Semper Barbarusele
+ 637	 635. Barbarus Semperile
+ 638	 636. Barbarus Semperile
+ 639	 637. Barbarus Semperile
+ 640	 638. Semper Barbarusele
+ 641	 639. Barbarus Semperile
+ 642	 640. Barbarus Semperile
+ 643	 641. Semper Barbarusele
+ 644	 642. Barbarus Semperile
+ 645	 643. Barbarus Semperile
+ 646	 644. Semper Barbarusele
+ 647	 645. Semper Barbarusele
+ 648	 646. Barbarus Semperile
+ 649	 647. Semper Barbarusele
+ 650	 648. Semper Barbarusele
+ 651	 649. Barbarus Semperile
+ 652	 650. Semper Barbarusele
+ 653	 651. Barbarus Semperile
+ 654	 652. Barbarus Semperile
+ 655	 653. Semper Barbarusele
+ 656	 654. Barbarus Semperile
+ 657	 655. Barbarus Semperile
+ 658	 656. Barbarus Semperile
+ 659	 657. Barbarus Semperile
+ 660	 658. Barbarus Semperile
+ 661	 659. Barbarus Semperile
+ 662	 660. Barbarus Semperile
+ 663	 661. Barbarus Semperile
+ 664	 662. Barbarus Semperile
+ 665	 663. Semper Barbarusele
+ 666	 664. Barbarus Semperile
+ 667	 665. Semper Barbarusele
+ 668	 666. Barbarus Semperile
+ 669	 667. Barbarus Semperile
+ 670	 668. Semper Barbarusele
+ 671	 669. Barbarus Semperile
+ 672	 670. Semper Barbarusele
+ 673	 1	 1. Barbarus Semperile
+ 674	 2	 2. Barbarus Semperile
+ 675	 3	 3. Barbarus Semperile
+ 676	 4	 4. Barbarus Semperile
+ 677	 5	 5. Semper Barbarusele
+ 678	 6	 6. Barbarus Semperile
+ 679	 7	 7. Barbarus Semperile
+ 680	 8	 8. Barbarus Semperile
+ 681	 9	 9. Barbarus Semperile
+ 682	 10	 10. Barbarus Semperile
+ 683	 11	 11. Semper Barbarusele
+ 684	 12	 12. Barbarus Semperile
+ 685	 13	 13. Semper Barbarusele
+ 686	 14	 14. Barbarus Semperile
+ 687	 15	 15. Barbarus Semperile
+ 688	 16	 16. Barbarus Semperile
+ 689	 17	 17. Semper Barbarusele
+ 690	 18	 18. Barbarus Semperile
+ 691	 19	 19. Semper jt. Barbarusele
+ 692	 20	 20. Barbarus Semperile
+ 693	 21	 21. Semper Barbarusele
+ 694	 22	 22. Barbarus Semperile
+ 695	 23	 23. Semper Barbarusele
+ 696	 24	 24. Barbarus Semperile
+ 697	 25	 25. Barbarus Semperile
+ 698	 26	 26. Semper Barbarusele
+ 699	 27	 27. Barbarus Semperile
+ 700	 28	 28. Barbarus Semperile
+ 701	 29	 29. Semper Barbarusele
+ 702	 30	 30. Barbarus Semperile
+ 703	 31	 31. Barbarus Semperile
+ 704	 32	 32. Semper Barbarusele
+ 705	 33	 33. Barbarus Semperile
+ 706	 34	 34. Semper Barbarusele
+ 707	 35	 35. Barbarus Semperile
+ 708	 36	 36. Barbarus Semperile
+ 709	 37	 37. Semper Barbarusele
+ 710	 38	 38. Semper Barbarusele
+ 711	 39	 39. Barbarus Semperile
+ 712	 40	 40. Barbarus Semperile
+ 713	 41	 41. Semper Barbarusele
+ 714	 42	 42. Semper Barbarusele
+ 715	 43	 43. Barbarus Semperile
+ 716	 44	 44. Semper Barbarusele
+ 717	 45	 45. Barbarus Semperile
+ 718	 46	 46. Semper Barbarusele
+ 719	 47	 47. Barbarus Semperile
+ 720	 48	 48. Semper Barbarusele
+ 721	 49	 49. Barbarus Semperile
+ 722	 50	 50. Semper Barbarusele
+ 723	 51	 51. Semper Barbarusele
+ 724	 52	 52. Barbarus Semperile
+ 725	 53	 53. Barbarus Semperile ja Tuglasele
+ 726	 54	 54. Semper Barbarusele
+ 727	 55	 55. Barbarus Semperile
+ 728	 56	 56. Semper Barbarusele
+ 729	 57	 57. Semper Barbarusele
+ 730	 58	 58. Barbarus Semperile
+ 731	 59	 59. Semper Barbarusele
+ 732	 60	 60. Barbarus Semperile
+ 733	 61	 61. Barbarus Semperile
+ 734	 62	 62. Semper Barbarusele
+ 735	 63	 63. Barbarus Semperile
+ 736	 64	 64. Semper Barbarusele
+ 737	 65	 65. Barbarus Semperile
+ 738	 66	 66. Barbarus Semperile
+ 739	 67	 67. Semper Barbarusele
+ 740	 68	 68. Barbarus Semperile
+ 741	 69	 69. Barbarus Semperile
+ 742	 70	 70. Semper Barbarusele
+ 743	 71	 71. Barbarus Semperile
+ 744	 72	 72. Barbarus jt Semperile
+ 745	 73	 73. Barbarus Semperile
+ 746	 74	 74. Barbarus Semperile
+ 747	 75	 75. Semper ja Tuglas Barbarusele
+ 748	 76	 76. Semper Barbarusele
+ 749	 77	 77. Semper Barbarusele
+ 750	 78	 78. Barbarus Semperile
+ 751	 79	 79. Barbarus Semperile
+ 752	 80	 80. Semper Barbarusele
+ 753	 81	 81. Barbarus Semperile
+ 754	 82	 82. Semper Barbarusele
+ 755	 83	 83. Semper Barbarusele
+ 756	 84	 84. Barbarus Semperile
+ 757	 85	 85. Barbarus Semperile
+ 758	 86	 86. Semper Barbarusele
+ 759	 87	 87. Semper Barbarusele
+ 760	 88	 88. Semper Barbarusele
+ 761	 89	 89. Barbarus Semperile
+ 762	 90	 90. Semper Barbarusele
+ 763	 91	 91. Barbarus Semperile
+ 764	 92	 92. Semper Barbarusele
+ 765	 93	 93. Barbarus Semperile
+ 766	 94	 94. Semper Barbarusele
+ 767	 95	 95. Barbarus Semperile
+ 768	 96	 96. Semper Barbarusele
+ 769	 97	 97. Barbarus Semperile
+ 770	 98	 98. Semper Barbarusele
+ 771	 99	 99. Semper Barbarusele
+ 772	 100	 100. Barbarus Semperile
+ 773	 101	 101. Semper Barbarusele
+ 774	 102	 102. Barbarus Semperile
+ 775	 103	 103. Barbarus Semperile
+ 776	 104	 104. Semper Barbarusele
+ 777	 105	 105. Barbarus Semperile
+ 778	 106	 106. Barbarus Semperile
+ 779	 107	 107. Semper Barbarusele
+ 780	 108	 108. Semper Barbarusele
+ 781	 109	 109. Barbarus jt. Semperile
+ 782	 110	 110. Barbarus Semperile
+ 783	 111	 111. Barbarus Semperile
+ 784	 112	 112. Semper Barbarusele
+ 785	 113	 113. Barbarus Semperile
+ 786	 114	 114. Barbarus Semperile
+ 787	 115	 115. Semper Barbarusele
+ 788	 116	 116. Barbarus Semperile
+ 789	 117	 117. Barbarus Semperile
+ 790	 118	 118. Semper Barbarusele
+ 791	 119	 119. Barbarus Semperile
+ 792	 120	 120. Semper Barbarusele
+ 793	 121	 121. Barbarus Semperile
+ 794	 122	 122. Barbarus Semperile
+ 795	 123	 123. Semper Barbarusele
+ 796	 124	 124. Barbarus Semperile
+ 797	 125	 125. Barbarus Semperile
+ 798	 126	 126. Barbarus Semperile
+ 799	 127	 127. Barbarus Semperile
+ 800	 128	 128. Semper Barbarusele
+ 801	 129	 129. Barbarus Semperile
+ 802	 130	 130. Semper Barbarusele
+ 803	 131	 131. Barbarus Semperile
+ 804	 132	 132. Semper Barbarusele
+ 805	 133	 133. Barbarus Semperile
+ 806	 134	 134. Barbarus Semperile
+ 807	 135	 135. Semper Barbarusele
+ 808	 136	 136. Barbarus Semperile
+ 809	 137	 137. Semper Barbarusele
+ 810	 138	 138. Semper jt. Barbarusele
+ 811	 139	 139. Semper Barbarusele
+ 812	 140	 140. Barbarus Semperile
+ 813	 141	 141. Barbarus ja J. Vahtra Semperile
+ 814	 142	 142. Semper Barbarusele
+ 815	 143	 143. Barbarus Semperile
+ 816	 144	 144. Semper Barbarusele
+ 817	 145	 145. Barbarus Semperile
+ 818	 146	 146. Barbarus Semperile
+ 819	 147	 147. Semper Barbarusele
+ 820	 148	 148. Barbarus Semperile
+ 821	 149	 149. Semper Barbarusele
+ 822	 150	 150. Barbarus Semperile
+ 823	 151	 151. Semper Barbarusele
+ 824	 152	 152. Barbarus Semperile
+ 825	 153	 153. Semper Barbarusele
+ 826	 154	 154. Barbarus jt Semperile
+ 827	 155	 155. Barbarus Semperile
+ 828	 156	 156. Barbarus Semperile
+ 829	 157	 157. Semper Barbarusele
+ 830	 158	 158. Barbarus Semperile
+ 831	 159	 159. Semper Barbarusele
+ 832	 160	 160. Semper Barbarusele
+ 833	 161	 161. Barbarus Semperile
+ 834	 162	 162. Semper Barbarusele
+ 835	 163	 163. Barbarus Semperile
+ 836	 164	 164. Semper Barbarusele
+ 837	 165	 165. Barbarus Semperile
+ 838	 166	 166. Barbarus Semperile
+ 839	 167	 167. Semper Barbarusele
+ 840	 168	 168. Semper jt Barbarusele
+ 841	 169	 169. Barbarus Semperile
+ 842	 170	 170. Semper Barbarusele
+ 843	 171	 171. Semper Barbarusele
+ 844	 172	 172. Barbarus Semperile
+ 845	 173	 173. Semper Barbarusele
+ 846	 174	 174. Barbarus Semperile
+ 847	 175	 175. Barbarus Semperile
+ 848	 176	 176. Semper Barbarusele
+ 849	 177	 177. Barbarus Semperile
+ 850	 178	 178. Barbarus Semperile
+ 851	 179	 179. Semper Barbarusele
+ 852	 180	 180. Barbarus Semperile
+ 853	 181	 181. Semper Barbarusele
+ 854	 182	 182. Barbarus Semperile
+ 855	 183	 183. Semper Barbarusele
+ 856	 184	 184. Barbarus Semperile
+ 857	 185	 185. Semper Barbarusele
+ 858	 186	 186. Barbarus Semperile
+ 859	 187	 187. Semper Barbarusele
+ 860	 188	 188. Barbarus Semperile
+ 861	 189	 189. Semper Barbarusele
+ 862	 190	 190. Semper Barbarusele
+ 863	 191	 191. Semper Barbarusele
+ 864	 192	 192. Barbarus Semperile
+ 865	 193	 193. Semper Barbarusele
+ 866	 194	 194. Barbarus Semperile
+ 867	 195	 195. Semper Barbarusele
+ 868	 196	 196. Barbarus Semperile
+ 869	 197	 197. Semper Barbarusele
+ 870	 198	 198. Barbarus Semperile
+ 871	 199	 199. Semper Barbarusele
+ 872	 200	 200. Barbarus Semperile
+ 873	 201	 201. Barbarus Semperile
+ 874	 202	 202. Semper Barbarusele
+ 875	 203	 203. Barbarus Semperile
+ 876	 204	 204. Semper Barbarusele
+ 877	 205	 205. Barbarus Semperile
+ 878	 206	 206. Semper Barbarusele
+ 879	 207	 207. Barbarus Semperile
+ 880	 208	 208. Semper Barbarusele
+ 881	 209	 209. Barbarus Semperile
+ 882	 210	 210. Barbarus Semperile
+ 883	 211	 211. Semper Barbarusele
+ 884	 212	 212. Barbarus Semperile
+ 885	 213	 213. Semper Barbarusele
+ 886	 214	 214. Semper Barbarusele
+ 887	 215	 215. Barbarus Semperile
+ 888	 216	 216. Barbarus Semperile
+ 889	 217	 217. Semper Barbarusele
+ 890	 218	 218. Barbarus Semperile
+ 891	 219	 219. Semper Barbarusele
+ 892	 220	 220. Barbarus Semperile
+ 893	 221	 221. Semper Barbarusele
+ 894	 222	 222. Semper Barbarusele
+ 895	 223	 223. Barbarus Semperile
+ 896	 224	 224. Barbarus Semperile
+ 897	 225	 225. Barbarus Semperile
+ 898	 226	 226. Semper Barbarusele
+ 899	 227	 227. Barbarus Semperile
+ 900	 228	 228. Semper Barbarusele
+ 901	 229	 229. Barbarus Semperile
+ 902	 230	 230. Semper Barbarusele
+ 903	 231	 231. Semper Barbarusele
+ 904	 232	 232. Barbarus Semperile
+ 905	 233	 233. Semper Barbarusele
+ 906	 234	 234. Barbarus Semperile
+ 907	 235	 235. Semper Barbarusele
+ 908	 236	 236. Barbarus Semperile
+ 909	 237	 237. Semper Barbarusele
+ 910	 238	 237. Semper Barbarusele
+ 911	 239	 238. Barbarus Semperile
+ 912	 240	 239. Semper Barbarusele
+ 913	 241	 240. Barbarus Semperile
+ 914	 242	 241. Semper Barbarusele
+ 915	 243	 242. Barbarus Semperile
+ 916	 244	 243. Semper Barbarusele
+ 917	 245	 244. Barbarus Semperile
+ 918	 246	 245. Semper Barbarusele
+ 919	 247	 246. Barbarus Semperile
+ 920	 248	 247. Barbarus Semperile
+ 921	 249	 248. Barbarus Semperile 
+ 922	 250	 249. Barbarus Semperile
+ 923	 251	 250. Barbarus Semperile
+ 924	 252	 251. Semper Barbarusele
+ 925	 253	 252. Barbarus Semperile
+ 926	 254	 253. Semper Barbarusele
+ 927	 255	 254. Semper Barbarusele
+ 928	 256	 255. Barbarus Semperile
+ 929	 257	 257. Semper Barbarusele
+ 930	 258	 258. Barbarus Semperile
+ 931	 259	 259. Semper Barbarusele
+ 932	 260	 260. Semper Barbarusele
+ 933	 261	 261. Barbarus Semperile
+ 934	 262	 262. Barbarus Semperile
+ 935	 263	 263. Semper Barbarusele
+ 936	 264	 264. Barbarus Semperile
+ 937	 265	 265. Semper Barbarusele
+ 938	 266	 266. Barbarus Semperile
+ 939	 267	 267. Semper Barbarusele
+ 940	 268	 268. Barbarus Semperile
+ 941	 269	 269. Semper Barbarusele
+ 942	 270	 270. Barbarus Semperile
+ 943	 271	 271. Barbarus Semperile
+ 944	 272	 272. Semper Barbarusele
+ 945	 273	 273. Barbarus Semperile
+ 946	 274	 274. Barbarus Semperile
+ 947	 275	 275. Semper Barbarusele
+ 948	 276	 276. Barbarus Semperile
+ 949	 277	 277. Semper Barbarusele
+ 950	 278	 278. Semper Barbarusele
+ 951	 279	 279. Barbarus Semperile
+ 952	 280	 280. Barbarus Semperile
+ 953	 281	 281. Semper Barbarusele
+ 954	 282	 282. Barbarus Semperile
+ 955	 283	 283. Semper Barbarusele
+ 956	 284	 284. Barbarus Semperile
+ 957	 285	 285. Semper Barbarusele
+ 958	 286	 286. Semper Barbarusele
+ 959	 287	 287. Barbarus Semperile
+ 960	 288	 288. Semper Barbarusele
+ 961	 289	 289. Semper Barbarusele
+ 962	 290	 290. Semper Barbarusele
+ 963	 291	 291. Barbarus Semperile
+ 964	 292	 292. Semper Barbarusele
+ 965	 293	 293. Semper Barbarusele
+ 966	 294	 294. Barbarus Semperile
+ 967	 295	 295. Semper Barbarusele
+ 968	 296	 296. Barbarus Semperile
+ 969	 297	 297. Semper Barbarusele
+ 970	 298	 298. Barbarus Semperile
+ 971	 299	 299. Semper Barbarusele
+ 972	 300	 300. Barbarus Semperile
+ 973	 301	 301. Barbarus Semperile
+ 974	 302	 302. Semper Barbarusele
+ 975	 303	 303. Barbarus Semperile
+ 976	 304	 304. Semper Barbarusele
+ 977	 305	 305. Semper Barbarusele
+ 978	 306	 306. Barbarus Semperile
+ 979	 307	 307. Barbarus Semperile
+ 980	 308	 308. Semper Barbarusele
+ 981	 309	 309. Barbarus Semperile
+ 982	 310	 310. Semper Barbarusele
+ 983	 311	 311. Barbarus Semperile
+ 984	 312	 312. Barbarus Semperile
+ 985	 313	 313. Semper Barbarusele
+ 986	 314	 314. Semper Barbarusele
+ 987	 315	 315. Barbarus Semperile
+ 988	 316	 316. Barbarus Semperile
+ 989	 317	 317. Semper Barbarusele
+ 990	 318	 318. Barbarus Semperile
+ 991	 319	 319. Barbarus Semperile
+ 992	 320	 320. Semper Barbarusele
+ 993	 321	 321. Barbarus Semperile
+ 994	 322	 322. Barbarus Semperile
+ 995	 323	 323. Semper Barbarusele
+ 996	 324	 324. Barbarus Semperile
+ 997	 325	 325. Semper Barbarusele
+ 998	 326	 326. Barbarus Semperile
+ 999	 327	 327. Barbarus Semperile
+ 1000	 328	 328. Semper Barbarusele
+ 1001	 329	 329. Semper Barbarusele
+ 1002	 330	 330. Barbarus Semperile
+ 1003	 331	 331. Barbarus Semperile
+ 1004	 332	 332. Semper Barbarusele
+ 1005	 333	 333. Barbarus Semperile
+ 1006	 334	 334. Semper Barbarusele
+ 1007	 335	 335. Barbarus Semperile
+ 1008	 336	 336. Semper Barbarusele
+ 1009	 337	 337. Barbarus Semperile
+ 1010	 338	 338. Barbarus Semperile
+ 1011	 339	 339. Semper Barbarusele
+ 1012	 340	 340. Barbarus Semperile
+ 1013	 341	 338. Semper Barbarusele
+ 1014	 342	 339. Barbarus Semperile
+ 1015	 343	 340. Semper Barbarusele
+ 1016	 344	 341. Barbarus Semperile
+ 1017	 345	 342. Barbarus Semperile
+ 1018	 346	 343. Barbarus Semperile
+ 1019	 347	 344. Semper Barbarusele
+ 1020	 348	 345. Barbarus Semperile
+ 1021	 349	 346. Semper Barbarusele
+ 1022	 350	 347. Barbarus Semperile
+ 1023	 351	 348. Semper Barbarusele
+ 1024	 352	 349. Barbarus Semperile
+ 1025	 353	 350. Semper Barbarusele
+ 1026	 354	 351. Barbarus Semperile
+ 1027	 355	 352. Semper Barbarusele
+ 1028	 356	 353. Barbarus Semperile
+ 1029	 357	 354. Semper Barbarusele
+ 1030	 358	 355. Barbarus Semperile
+ 1031	 359	 356. Semper Barbarusele
+ 1032	 360	 357. Barbarus Semperile
+ 1033	 361	 358. Barbarus Semperile
+ 1034	 362	 359. Barbarus Semperile
+ 1035	 363	 361. Barbarus Semperile
+ 1036	 364	 362. Barbarus Semperile
+ 1037	 365	 363. Semper Barbarusele
+ 1038	 366	 364. Barbarus Semperile
+ 1039	 367	 365. Barbarus Semperile
+ 1040	 368	 366. Barbarus Semperile
+ 1041	 369	 367. Barbarus Semperile
+ 1042	 370	 368. Barbarus Semperile
+ 1043	 371	 369. Semper Barbarusele
+ 1044	 372	 370. Barbarus Semperile
+ 1045	 373	 371. Barbarus Semperile
+ 1046	 374	 372. Semper Barbarusele
+ 1047	 375	 373. Barbarus Semperile
+ 1048	 376	 374. Semper Barbarusele
+ 1049	 377	 375. Barbarus Semperile
+ 1050	 378	 376. Semper Barbarusele
+ 1051	 379	 377. Barbarus Semperile
+ 1052	 380	 378. Semper Barbarusele
+ 1053	 381	 379. Barbarus Semperile
+ 1054	 382	 380. Semper Barbarusele
+ 1055	 383	 381. Barbarus Semperile
+ 1056	 384	 382. Semper Barbarusele
+ 1057	 385	 383. Barbarus Semperile
+ 1058	 386	 384. Barbarus Semperile
+ 1059	 387	 385. Semper Barbarusele
+ 1060	 388	 386. Barbarus Semperile
+ 1061	 389	 387. Semper Barbarusele
+ 1062	 390	 388. Barbarus Semperile
+ 1063	 391	 389. Semper Barbarusele
+ 1064	 392	 390. Barbarus Semperile
+ 1065	 393	 391. Barbarus Semperile
+ 1066	 394	 392. Semper Barbarusele
+ 1067	 395	 393. Barbarus Semperile
+ 1068	 396	 394. Barbarus Semperile
+ 1069	 397	 395. Semper Barbarusele
+ 1070	 398	 396. Barbarus Semperile
+ 1071	 399	 397. Semper Barbarusele
+ 1072	 400	 398. Barbarus Semperile
+ 1073	 401	 399. Barbarus Semperile
+ 1074	 402	 400. Barbarus Semperile
+ 1075	 403	 401. Semper Barbarusele
+ 1076	 404	 402. Barbarus Semperile
+ 1077	 405	 403. Semper Barbarusele
+ 1078	 406	 404. Barbarus Semperile
+ 1079	 407	 405. Barbarus Semperile
+ 1080	 408	 406. Semper Barbarusele
+ 1081	 409	 407. Barbarus Semperile
+ 1082	 410	 408. Barbarus Semperile
+ 1083	 411	 409. Semper Barbarusele
+ 1084	 412	 410. Barbarus Semperile
+ 1085	 413	 411. Semper Barbarusele
+ 1086	 414	 412. Barbarus Semperile
+ 1087	 415	 413. Semper Barbarusele
+ 1088	 416	 414. Barbarus Semperile
+ 1089	 417	 415. Semper Barbarusele
+ 1090	 418	 416. Barbarus Semperile
+ 1091	 419	 417. Semper Barbarusele
+ 1092	 420	 418. Barbarus Semperile
+ 1093	 421	 419. Barbarus Semperile
+ 1094	 422	 420. Semper Barbarusele
+ 1095	 423	 421. Barbarus Semperile
+ 1096	 424	 422. Semper Barbarusele
+ 1097	 425	 423. Barbarus Semperile
+ 1098	 426	 424. Barbarus Semperile
+ 1099	 427	 425. Barbarus Semperile
+ 1100	 428	 426. Semper Barbarusele
+ 1101	 429	 427. Semper Barbarusele
+ 1102	 430	 428. Barbarus Semperile
+ 1103	 431	 429. Semper Barbarusele
+ 1104	 432	 430. Barbarus Semperile
+ 1105	 433	 431. Barbarus Semperile
+ 1106	 434	 432. Barbarus Semperile
+ 1107	 435	 433. Semper Barbarusele
+ 1108	 436	 434. Barbarus Semperile
+ 1109	 437	 435. Semper Barbarusele
+ 1110	 438	 436. Barbarus Semperile
+ 1111	 439	 437. Semper Barbarusele
+ 1112	 440	 438. Barbarus Semperile
+ 1113	 441	 439. Barbarus Semperile
+ 1114	 442	 440. Semper Barbarusele
+ 1115	 443	 441. Barbarus Semperile
+ 1116	 444	 442. Semper Barbarusele
+ 1117	 445	 443. Barbarus Semperile
+ 1118	 446	 444. Semper Barbarusele
+ 1119	 447	 445. Barbarus Semperile
+ 1120	 448	 446. Semper Barbarusele
+ 1121	 449	 447. Barbarus Semperile
+ 1122	 450	 448. Semper Barbarusele
+ 1123	 451	 449. Semper Barbarusele
+ 1124	 452	 450. Barbarus Semperile
+ 1125	 453	 451. Barbarus Semperile
+ 1126	 454	 452. Semper Barbarusele
+ 1127	 455	 453. Barbarus Semperile
+ 1128	 456	 454. Barbarus Semperile
+ 1129	 457	 455. Semper Barbarusele
+ 1130	 458	 456. Barbarus Semperile
+ 1131	 459	 457. Barbarus Semperile
+ 1132	 460	 458. Semper Barbarusele
+ 1133	 461	 459. Barbarus Semperile
+ 1134	 462	 460. Semper Barbarusele
+ 1135	 463	 461. Barbarus Semperile
+ 1136	 464	 462. Barbarus Semperile
+ 1137	 465	 463. Semper Barbarusele
+ 1138	 466	 464. Semper Barbarusele
+ 1139	 467	 465. Barbarus Semperile
+ 1140	 468	 466. Barbarus Semperile
+ 1141	 469	 467. Semper Barbarusele
+ 1142	 470	 468. Barbarus Semperile
+ 1143	 471	 469. Semper Barbarusele
+ 1144	 472	 470. Barbarus Semperile
+ 1145	 473	 471. Barbarus Semperile
+ 1146	 474	 472. Barbarus Semperile
+ 1147	 475	 473. Semper Barbarusele
+ 1148	 476	 474. Barbarus Semperile
+ 1149	 477	 475. Semper Barbarusele
+ 1150	 478	 476. Barbarus Semperile
+ 1151	 479	 477. Semper Barbarusele
+ 1152	 480	 478. Barbarus Semperile
+ 1153	 481	 479. Semper Barbarusele
+ 1154	 482	 480. Barbarus Semperile
+ 1155	 483	 481. Semper Barbarusele
+ 1156	 484	 482. Barbarus Semperile
+ 1157	 485	 483. Barbarus Semperile
+ 1158	 486	 484. Semper Barbarusele
+ 1159	 487	 485. Barbarus Semperile
+ 1160	 488	 486. Semper Barbarusele
+ 1161	 489	 487. Barbarus Semperile
+ 1162	 490	 488. Barbarus Semperile
+ 1163	 491	 489. Semper Barbarusele
+ 1164	 492	 490. Barbarus Semperile
+ 1165	 493	 491. Semper Barbarusele
+ 1166	 494	 492. Barbarus Semperile
+ 1167	 495	 493. Barbarus Semperile
+ 1168	 496	 494. Barbarus Semperile
+ 1169	 497	 495. Semper Barbarusele
+ 1170	 498	 496. Barbarus Semperile
+ 1171	 499	 497. Semper Barbarusele
+ 1172	 500	 498. Barbarus Semperile
+ 1173	 501	 499. Barbarus Semperile
+ 1174	 502	 500. Barbarus Semperile
+ 1175	 503	 501. Semper Barbarusele
+ 1176	 504	 502. Semper Barbarusele
+ 1177	 505	 503. Barbarus Semperile
+ 1178	 506	 504. Barbarus Semperile
+ 1179	 507	 505. Barbarus Semperile
+ 1180	 508	 506. Barbarus Semperile
+ 1181	 509	 507. Semper Barbarusele
+ 1182	 510	 508. Barbarus Semperile
+ 1183	 511	 509. Barbarus Semperile
+ 1184	 512	 510. Semper Barbarusele
+ 1185	 513	 511. Barbarus Semperile
+ 1186	 514	 512. Semper Barbarusele
+ 1187	 515	 513. Barbarus Semperile
+ 1188	 516	 514. Barbarus Semperile
+ 1189	 517	 515. Semper Barbarusele
+ 1190	 518	 516. Barbarus Semperile
+ 1191	 519	 517. Barbarus Semperile
+ 1192	 520	 518. Semper Barbarusele
+ 1193	 521	 519. Barbarus Semperile
+ 1194	 522	 520. Barbarus Semperile
+ 1195	 523	 521. Barbarus Semperile
+ 1196	 524	 522. Semper Barbarusele
+ 1197	 525	 523. Semper Barbarusele
+ 1198	 526	 524. Barbarus Semperile
+ 1199	 527	 525. Barbarus Semperile
+ 1200	 528	 526. Semper Barbarusele
+ 1201	 529	 527. Barbarus Semperile
+ 1202	 530	 528. Barbarus Semperile
+ 1203	 531	 529. Barbarus Semperile
+ 1204	 532	 530. Semper Barbarusele
+ 1205	 533	 531. Barbarus Semperile
+ 1206	 534	 532. Semper Barbarusele
+ 1207	 535	 533. Barbarus Semperile
+ 1208	 536	 534. Barbarus Semperile
+ 1209	 537	 535. Semper Barbarusele
+ 1210	 538	 536. Barbarus Semperile
+ 1211	 539	 537. Barbarus Semperile
+ 1212	 540	 538. Semper Barbarusele
+ 1213	 541	 539. Barbarus Semperile
+ 1214	 542	 540. Semper Barbarusele
+ 1215	 543	 541. Barbarus Semperile
+ 1216	 544	 542. Semper Barbarusele
+ 1217	 545	 543. Barbarus Semperile
+ 1218	 546	 544. Semper Barbarusele
+ 1219	 547	 545. Barbarus Semperile
+ 1220	 548	 546. Barbarus Semperile
+ 1221	 549	 547. Semper Barbarusele
+ 1222	 550	 548. Barbarus Semperile
+ 1223	 551	 549. Semper Barbarusele
